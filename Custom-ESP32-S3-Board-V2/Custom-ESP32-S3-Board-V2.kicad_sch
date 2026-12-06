@@ -10484,16 +10484,6 @@
 		)
 		(uuid "03278a8e-5b38-487e-ab78-bcbb9ba8f53d")
 	)
-	(label "GPIO5"
-		(at 193.04 261.62 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0ec71db3-7273-495c-bd3b-0b127ff1533e")
-	)
 	(label "SDA"
 		(at 222.25 204.47 0)
 		(effects
@@ -10534,6 +10524,16 @@
 		)
 		(uuid "25d9750d-f5b2-4db3-b2b4-71378b29ea2b")
 	)
+	(label "GPIO5"
+		(at 193.04 256.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "27ac3f38-a46b-4a7e-a614-bb0533e0dab4")
+	)
 	(label "A2"
 		(at 284.48 196.85 180)
 		(effects
@@ -10543,6 +10543,16 @@
 			(justify right bottom)
 		)
 		(uuid "28c3d5a5-cb19-4f4d-97cd-bde3f193f3b9")
+	)
+	(label "GPIO4"
+		(at 193.04 261.62 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "29f24e52-936b-4d6a-8af9-bee493edf815")
 	)
 	(label "GPIO5"
 		(at 284.48 176.53 180)
@@ -10683,16 +10693,6 @@
 			(justify left bottom)
 		)
 		(uuid "62599f03-12a3-41ca-8548-6ace1855fdfd")
-	)
-	(label "GPIO4"
-		(at 193.04 256.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "6608235d-fc0c-4cef-abe4-241780d70f33")
 	)
 	(label "GPIO0"
 		(at 284.48 163.83 180)
