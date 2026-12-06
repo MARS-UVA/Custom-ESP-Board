@@ -10514,6 +10514,16 @@
 		)
 		(uuid "1775e21f-fad1-4fdc-8c1e-a40738e92ca1")
 	)
+	(label "SCL"
+		(at 284.48 204.47 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "253c4a40-ec3c-40ee-8ee5-3b48b0b5c98b")
+	)
 	(label "B1"
 		(at 331.47 186.69 0)
 		(effects
@@ -10725,14 +10735,14 @@
 		(uuid "6b004b70-2a68-4f11-9743-c9ef06247432")
 	)
 	(label "SDA"
-		(at 284.48 204.47 180)
+		(at 284.48 201.93 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "6c59bc99-eb35-4f48-9fb7-99f4b27835df")
+		(uuid "6b48bde0-ee3a-47d8-a490-048899add9ba")
 	)
 	(label "GPIO7"
 		(at 193.04 259.08 0)
@@ -10863,16 +10873,6 @@
 			(justify left bottom)
 		)
 		(uuid "a2cc6f6a-2992-4347-9017-f5d8344b5b23")
-	)
-	(label "SCL"
-		(at 284.48 201.93 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "a338080d-537b-4d3b-8ace-0cb019a63593")
 	)
 	(label "UART1 TX"
 		(at 247.65 297.18 180)
