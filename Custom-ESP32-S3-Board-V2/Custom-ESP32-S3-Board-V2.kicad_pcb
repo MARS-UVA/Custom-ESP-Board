@@ -2254,7 +2254,7 @@
 	(footprint "MARS_footprints:el_gagto"
 		(layer "F.Cu")
 		(uuid "34db853b-a69a-4f10-9950-ff9ed316913e")
-		(at 137.4 75)
+		(at 137.4 73.95)
 		(property "Reference" "G***"
 			(at 0 0 0)
 			(layer "F.SilkS")
