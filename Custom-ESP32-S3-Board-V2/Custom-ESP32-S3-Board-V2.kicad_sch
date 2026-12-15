@@ -17818,7 +17818,7 @@
 				)
 			)
 		)
-		(property "Value" "18uH"
+		(property "Value" "10uH"
 			(at 224.79 149.86 90)
 			(show_name no)
 			(do_not_autoplace no)

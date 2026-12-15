@@ -515,7 +515,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Custom-ESP32-S3-Board-V2.kicad_pro",
+    "filename": "Custom-ESP-USB-Only.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -691,8 +691,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Custom-ESP32-S3-Board-V2.kicad_sch",
-        "name": "Custom-ESP32-S3-Board-V2",
+        "filename": "Custom-ESP-USB-Only.kicad_sch",
+        "name": "Custom-ESP-USB-Only",
         "uuid": "5a9746e6-cf80-4c07-bd51-84992fc8b001"
       }
     ],
@@ -702,7 +702,7 @@
   "sheets": [
     [
       "5a9746e6-cf80-4c07-bd51-84992fc8b001",
-      "Custom-ESP32-S3-Board-V2"
+      "Custom-ESP-USB-Only"
     ]
   ],
   "text_variables": {},

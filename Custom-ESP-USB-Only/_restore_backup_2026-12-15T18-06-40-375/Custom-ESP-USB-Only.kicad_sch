@@ -11154,7 +11154,7 @@
 			(uuid "9c609508-d18d-4d52-98bd-c34272dfe45a")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR022")
 					(unit 1)
@@ -11232,7 +11232,7 @@
 			(uuid "ed9b406b-6ac7-415a-8d9b-f86c1dcd10b5")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR039")
 					(unit 1)
@@ -11311,7 +11311,7 @@
 			(uuid "9c7e9a84-a2c3-4583-bf12-ea6c3a6ebb23")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J4")
 					(unit 1)
@@ -11391,7 +11391,7 @@
 			(uuid "01e51d1c-1f26-4c4b-b23f-41ab3b36dbf5")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J14")
 					(unit 1)
@@ -11470,7 +11470,7 @@
 			(uuid "d142fce4-6ce9-4d7b-951b-41630bfdda0f")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR028")
 					(unit 1)
@@ -11621,7 +11621,7 @@
 			(uuid "84997822-e9b9-4075-a099-e11b321a578c")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "U3")
 					(unit 1)
@@ -11699,7 +11699,7 @@
 			(uuid "d15d9f9d-3af7-453c-976a-ede9ec75f027")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR020")
 					(unit 1)
@@ -11777,7 +11777,7 @@
 			(uuid "6ca79c4e-74e4-46f1-b27b-23a06658a71f")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR012")
 					(unit 1)
@@ -11857,7 +11857,7 @@
 			(uuid "f12f644c-d7a1-49a5-8dbe-229f05aa57fb")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R18")
 					(unit 1)
@@ -11951,7 +11951,7 @@
 			(uuid "4eda4efb-c4be-4993-b1e7-48b397937968")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "Q1")
 					(unit 1)
@@ -12029,7 +12029,7 @@
 			(uuid "601b238a-daf3-4863-beb9-923aa5ac0ac7")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR056")
 					(unit 1)
@@ -12106,7 +12106,7 @@
 			(uuid "4ecba1dc-c828-4e42-9031-6d6996c8c663")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR036")
 					(unit 1)
@@ -12185,7 +12185,7 @@
 			(uuid "6354d3ef-6653-4686-86a9-d94ae489c363")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR060")
 					(unit 1)
@@ -12262,7 +12262,7 @@
 			(uuid "e53071bb-b704-4965-8946-dde656c44774")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR05")
 					(unit 1)
@@ -12341,7 +12341,7 @@
 			(uuid "91337752-5f07-417a-b9aa-0e0d3a5ec70e")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR063")
 					(unit 1)
@@ -12423,7 +12423,7 @@
 			(uuid "1113b596-00a3-4bf0-8003-9f045e54cb74")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C7")
 					(unit 1)
@@ -12500,7 +12500,7 @@
 			(uuid "accc8358-7d0f-45f1-83a8-12d8a320faa6")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR09")
 					(unit 1)
@@ -12583,7 +12583,7 @@
 			(uuid "159508fc-f2c0-42af-8b3d-fbe27c95879c")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C19")
 					(unit 1)
@@ -12661,7 +12661,7 @@
 			(uuid "1a7d4ebf-fa18-4f38-9ef4-2c4153749b0e")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR015")
 					(unit 1)
@@ -12743,7 +12743,7 @@
 			(uuid "5aca1ce5-5907-42eb-b58e-f1f7d137a9ae")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R13")
 					(unit 1)
@@ -12821,7 +12821,7 @@
 			(uuid "3ac706f3-bf71-4f6b-b0db-f9616a69daa0")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR031")
 					(unit 1)
@@ -12900,7 +12900,7 @@
 			(uuid "f229875d-c490-4639-985b-0f913b6d58ed")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR055")
 					(unit 1)
@@ -12979,7 +12979,7 @@
 			(uuid "870f9332-e533-404f-8c1f-dd8cea6f04c6")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J1")
 					(unit 1)
@@ -13060,7 +13060,7 @@
 			(uuid "85cb5cc2-c92f-492e-8583-1a9f5f481129")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C14")
 					(unit 1)
@@ -13139,7 +13139,7 @@
 			(uuid "698d784e-41f1-42dc-997d-83245901c12b")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR048")
 					(unit 1)
@@ -13216,7 +13216,7 @@
 			(uuid "a605642b-71e5-43a2-ad2a-de1a1c5d8639")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR038")
 					(unit 1)
@@ -13297,7 +13297,7 @@
 			(uuid "a2bbfb3c-4077-4a61-9d87-5947b09dbf8a")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R16")
 					(unit 1)
@@ -13390,7 +13390,7 @@
 			(uuid "85b2b19c-3c9e-4e87-aa00-7edf8a8f19ca")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "D1")
 					(unit 1)
@@ -13469,7 +13469,7 @@
 			(uuid "b540e357-bdd0-42a8-8cda-7c769deb417e")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J13")
 					(unit 1)
@@ -13546,7 +13546,7 @@
 			(uuid "3a4560d0-49cb-4bbd-8ec6-7f0cc53b4fe2")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR010")
 					(unit 1)
@@ -13624,7 +13624,7 @@
 			(uuid "6e1b1ef7-a93e-4e22-9dda-d50c372b973f")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR042")
 					(unit 1)
@@ -13702,7 +13702,7 @@
 			(uuid "82008482-e486-4ea9-b8ad-069b8ae3d338")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR03")
 					(unit 1)
@@ -13790,7 +13790,7 @@
 			(uuid "be60f2d1-26c1-40ec-aaec-a3b2157e9a27")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J7")
 					(unit 1)
@@ -13869,7 +13869,7 @@
 			(uuid "28d8ad33-b4c6-49b2-9511-90348d088033")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR023")
 					(unit 1)
@@ -13948,7 +13948,7 @@
 			(uuid "908b154b-6adb-49d1-9ca2-b430fbb7536f")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR062")
 					(unit 1)
@@ -14027,7 +14027,7 @@
 			(uuid "bc43b099-b290-47a5-b2fe-f864ca2f575f")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR033")
 					(unit 1)
@@ -14115,7 +14115,7 @@
 			(uuid "fac17bb9-690a-4f69-a70b-a70c1738e904")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "D2")
 					(unit 1)
@@ -14192,7 +14192,7 @@
 			(uuid "ff8d88ff-6547-4aca-aeef-094a741ace2e")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR06")
 					(unit 1)
@@ -14274,7 +14274,7 @@
 			(uuid "d7256739-2b3e-423c-8c43-d656fd563547")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C10")
 					(unit 1)
@@ -14360,7 +14360,7 @@
 			(uuid "6ee3c8f7-285d-467a-8b55-d4e029649927")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J11")
 					(unit 1)
@@ -14441,7 +14441,7 @@
 			(uuid "f60287f2-542a-4a6b-a51c-6c601a704759")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C16")
 					(unit 1)
@@ -14520,7 +14520,7 @@
 			(uuid "ef9449c4-3d09-44d9-9b18-084cd774cb70")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR024")
 					(unit 1)
@@ -14602,7 +14602,7 @@
 			(uuid "2466cc5e-1a69-4595-bf09-aac3fa259c5d")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R7")
 					(unit 1)
@@ -14680,7 +14680,7 @@
 			(uuid "9f535512-93e4-48a4-841a-78a1c9c02483")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#FLG02")
 					(unit 1)
@@ -14778,7 +14778,7 @@
 			(uuid "fea76118-f5bc-4ec7-b182-b4d655c32e80")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J9")
 					(unit 1)
@@ -14861,7 +14861,7 @@
 			(uuid "381c157e-ae57-498f-b058-7910139c5309")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C18")
 					(unit 1)
@@ -14955,7 +14955,7 @@
 			(uuid "54de3614-9a2f-409a-a738-695f91f6ad44")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "Q1")
 					(unit 2)
@@ -15038,7 +15038,7 @@
 			(uuid "ceb2d7ec-87c2-489e-a215-35deb44135a9")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C20")
 					(unit 1)
@@ -15116,7 +15116,7 @@
 			(uuid "e924d010-6fce-4111-aab1-3cbcf1fbd7ac")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR021")
 					(unit 1)
@@ -15195,7 +15195,7 @@
 			(uuid "4a257834-6880-4945-b555-27981dab3c1e")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR051")
 					(unit 1)
@@ -15273,7 +15273,7 @@
 			(uuid "2755680b-9ff4-41d4-bb1d-58ddd2ae96c3")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR018")
 					(unit 1)
@@ -15354,7 +15354,7 @@
 			(uuid "aec9d83c-0ff0-4aae-9ddd-4a2ca91d6213")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R6")
 					(unit 1)
@@ -15436,7 +15436,7 @@
 			(uuid "1dad1578-fa7f-4a36-ab55-f4fd6da59526")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C21")
 					(unit 1)
@@ -15518,7 +15518,7 @@
 			(uuid "d8c9b4c7-9060-4744-bf58-2fe5998ced8d")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R3")
 					(unit 1)
@@ -15597,7 +15597,7 @@
 			(uuid "b4d01851-d993-47ca-bb54-30fbeb065a44")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR034")
 					(unit 1)
@@ -15675,7 +15675,7 @@
 			(uuid "70d31b51-6bcf-498d-ae12-690691bb5303")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR011")
 					(unit 1)
@@ -15805,7 +15805,7 @@
 			(uuid "4f19c8bb-59a6-4519-a158-715e6d5318c8")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "U2")
 					(unit 1)
@@ -15886,7 +15886,7 @@
 			(uuid "f3b7fecd-bcae-4232-9a12-2d95ae9768b3")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C13")
 					(unit 1)
@@ -15969,7 +15969,7 @@
 			(uuid "cff79705-b59c-439b-9af3-ff770c8a7430")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R11")
 					(unit 1)
@@ -16050,7 +16050,7 @@
 			(uuid "e7948af3-7d8b-45b4-a31f-f86d85d8fd27")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C1")
 					(unit 1)
@@ -16128,7 +16128,7 @@
 			(uuid "4afadaea-02b2-411b-848c-6542dc77142f")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR064")
 					(unit 1)
@@ -16208,7 +16208,7 @@
 			(uuid "26406833-29d4-41ec-8d85-a6510d350317")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "SW1")
 					(unit 1)
@@ -16287,7 +16287,7 @@
 			(uuid "5fbea94a-32b5-4b75-8ff7-64576b9d43e2")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR057")
 					(unit 1)
@@ -16366,7 +16366,7 @@
 			(uuid "ca620a70-ac01-4887-9d54-1795d6bee8e1")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR030")
 					(unit 1)
@@ -16444,7 +16444,7 @@
 			(uuid "e51d036f-1dad-4c00-a57f-6fa2ff86dff7")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR026")
 					(unit 1)
@@ -16523,7 +16523,7 @@
 			(uuid "ce2d0087-5cdf-4cbb-9d36-2418f7255313")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR035")
 					(unit 1)
@@ -16627,7 +16627,7 @@
 			(uuid "3ba2d53c-86e7-4292-9578-db0ef729d68e")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "U6")
 					(unit 1)
@@ -16706,7 +16706,7 @@
 			(uuid "c9e2ecac-ab1a-490d-99c6-35163d2f69ac")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR050")
 					(unit 1)
@@ -16789,7 +16789,7 @@
 			(uuid "5b850665-f9ae-461f-a936-ef09294be3ac")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C22")
 					(unit 1)
@@ -16881,7 +16881,7 @@
 			(uuid "7975e6aa-1cff-492d-87a5-4d26c34fb17e")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "SW2")
 					(unit 1)
@@ -16959,7 +16959,7 @@
 			(uuid "fd790b81-1c3b-425f-9b31-7b93a8e857af")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR037")
 					(unit 1)
@@ -17038,7 +17038,7 @@
 			(uuid "d11560fd-c694-4a83-824f-5dc7022cdd52")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR054")
 					(unit 1)
@@ -17116,7 +17116,7 @@
 			(uuid "5d1854f9-d7d0-4d84-97d6-060710226e64")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR019")
 					(unit 1)
@@ -17235,7 +17235,7 @@
 			(uuid "35fd555b-e248-4e48-ad87-53dd670d154a")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "U1")
 					(unit 1)
@@ -17314,7 +17314,7 @@
 			(uuid "a307f718-a6d5-4288-a4e3-aa1ab0f8b95c")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR01")
 					(unit 1)
@@ -17391,7 +17391,7 @@
 			(uuid "88d55cb9-cbfc-45a7-8b15-14ab9735b07a")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR045")
 					(unit 1)
@@ -17471,7 +17471,7 @@
 			(uuid "340b5fa6-1776-4295-a251-2946a4be09b9")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R17")
 					(unit 1)
@@ -17549,7 +17549,7 @@
 			(uuid "06a7cea3-8bb1-4b40-a147-80346b9d8c13")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#FLG03")
 					(unit 1)
@@ -17628,7 +17628,7 @@
 			(uuid "9120025b-bd4d-43dd-bbc3-319cd31d97e2")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#FLG04")
 					(unit 1)
@@ -17709,7 +17709,7 @@
 			(uuid "964450dc-5082-40a5-a1ba-9cf3c912e26e")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J2")
 					(unit 1)
@@ -17788,7 +17788,7 @@
 			(uuid "01c85404-f9a4-4852-84ae-971ee9285e51")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR029")
 					(unit 1)
@@ -17868,7 +17868,7 @@
 			(uuid "0d3433d5-9664-4a9e-8fbe-982b01a34e4e")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "L1")
 					(unit 1)
@@ -17950,7 +17950,7 @@
 			(uuid "da858e44-8414-4cc8-92a3-50d9fd73a606")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C6")
 					(unit 1)
@@ -18027,7 +18027,7 @@
 			(uuid "ee357aa0-23b6-41f7-8bd8-f5efd4a9bfb0")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR013")
 					(unit 1)
@@ -18104,7 +18104,7 @@
 			(uuid "c58444b7-6be2-40e5-a60d-7350cc2b6a39")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR046")
 					(unit 1)
@@ -18185,7 +18185,7 @@
 			(uuid "e2d2e526-99a1-41bd-b31b-6f4d4a6a4833")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C15")
 					(unit 1)
@@ -18264,7 +18264,7 @@
 			(uuid "7fbf0834-492a-4eee-8047-9f095a53f6ae")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR043")
 					(unit 1)
@@ -18343,7 +18343,7 @@
 			(uuid "a5a5d0db-fdf6-45a3-85e1-902207be1ef4")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR058")
 					(unit 1)
@@ -18422,7 +18422,7 @@
 			(uuid "962602c3-d7a8-463e-a862-799ae9b37fd4")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J8")
 					(unit 1)
@@ -18504,7 +18504,7 @@
 			(uuid "e9ce16ce-5685-4cf3-a4e8-cf19ef2951dd")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R1")
 					(unit 1)
@@ -18580,7 +18580,7 @@
 			)
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "H1")
 					(unit 1)
@@ -18662,7 +18662,7 @@
 			(uuid "39371538-6479-4453-b3b3-3cbbec9de5df")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C2")
 					(unit 1)
@@ -18740,7 +18740,7 @@
 			(uuid "b9af5810-44ca-4557-aa9f-801237cda579")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR014")
 					(unit 1)
@@ -18819,7 +18819,7 @@
 			(uuid "e9c436d8-dfa6-402a-a2b2-228586747d5b")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J10")
 					(unit 1)
@@ -18902,7 +18902,7 @@
 			(uuid "a33a7750-e2ad-4a6d-a603-22dd85b25765")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C11")
 					(unit 1)
@@ -18981,7 +18981,7 @@
 			(uuid "f8a4fea2-68a3-42e7-bb83-fadd00ab17e8")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR025")
 					(unit 1)
@@ -19059,7 +19059,7 @@
 			(uuid "5d98b89f-240a-4749-9b67-8ea06305261a")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR08")
 					(unit 1)
@@ -19137,7 +19137,7 @@
 			(uuid "ed8d19ff-f768-4d05-8475-6bcae45657f3")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR07")
 					(unit 1)
@@ -19336,7 +19336,7 @@
 			(uuid "5cfa38f9-f53c-48d6-8722-e0c7b5d64e80")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "U4")
 					(unit 1)
@@ -19419,7 +19419,7 @@
 			(uuid "c33545a3-1772-46a9-a873-5c4f301cc6f4")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C17")
 					(unit 1)
@@ -19501,7 +19501,7 @@
 			(uuid "ba988fe0-6775-41a3-9be9-be3e27c9e028")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R4")
 					(unit 1)
@@ -19583,7 +19583,7 @@
 			(uuid "d90e4628-f33d-4f84-a027-b9dd5cf3f764")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R15")
 					(unit 1)
@@ -19662,7 +19662,7 @@
 			(uuid "f7704648-b6d4-4f1a-be8b-a6eebf1b3580")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR041")
 					(unit 1)
@@ -19740,7 +19740,7 @@
 			(uuid "2cf9d835-7528-4326-91d7-c9e7d3309265")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#FLG01")
 					(unit 1)
@@ -19819,7 +19819,7 @@
 			(uuid "baa11f49-1a78-4e91-8bce-3b55b4f55e8a")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR032")
 					(unit 1)
@@ -19896,7 +19896,7 @@
 			(uuid "7afe3a87-aedb-4045-9600-13ce58867911")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR04")
 					(unit 1)
@@ -19978,7 +19978,7 @@
 			(uuid "305a176c-90c4-4923-8ef6-6f5443ecc4fa")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C8")
 					(unit 1)
@@ -20056,7 +20056,7 @@
 			(uuid "82f39d35-808a-425f-87c3-7cd8fad55c9d")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR049")
 					(unit 1)
@@ -20138,7 +20138,7 @@
 			(uuid "e9bb4dc9-9e19-40d7-99f6-c2e5efcdbeb8")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R10")
 					(unit 1)
@@ -20215,7 +20215,7 @@
 			(uuid "de86a786-d948-4469-945b-4eb3f197d0f3")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR017")
 					(unit 1)
@@ -20333,7 +20333,7 @@
 			(uuid "54fde0f9-41fa-4cf2-a71c-25e4777ad40b")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "U5")
 					(unit 1)
@@ -20412,7 +20412,7 @@
 			(uuid "1d8bdd93-0265-470b-8e4f-c12449a07d5c")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR027")
 					(unit 1)
@@ -20495,7 +20495,7 @@
 			(uuid "599b285b-7ccd-4a70-a249-a94915435743")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R12")
 					(unit 1)
@@ -20614,7 +20614,7 @@
 			(uuid "5b2e0b7d-9f43-41d8-b9cc-47d3050361a6")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J3")
 					(unit 1)
@@ -20696,7 +20696,7 @@
 			(uuid "fbd45319-c069-4d01-86f9-7fc3c5970bda")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C3")
 					(unit 1)
@@ -20778,7 +20778,7 @@
 			(uuid "ad0848d7-d704-4ba1-b490-317b8d54e8f0")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R5")
 					(unit 1)
@@ -20879,7 +20879,7 @@
 			(uuid "e402ff7d-c7d3-4e33-883b-fecc4107c9f5")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "U7")
 					(unit 1)
@@ -20970,7 +20970,7 @@
 			(uuid "34aa95e4-f8b6-45f1-b53f-300617ac49ee")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J6")
 					(unit 1)
@@ -21055,7 +21055,7 @@
 			(uuid "32e95c59-c4d5-4f51-9bb6-13d109eb6832")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J5")
 					(unit 1)
@@ -21136,7 +21136,7 @@
 			(uuid "196e5793-b1f4-47d8-b0f8-1f91c6933c39")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C4")
 					(unit 1)
@@ -21215,7 +21215,7 @@
 			(uuid "62157a6f-9716-4073-ab17-f04a226482ca")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR059")
 					(unit 1)
@@ -21292,7 +21292,7 @@
 			(uuid "b31d2aac-5f0a-4e95-abbf-696c7cc8f58a")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR047")
 					(unit 1)
@@ -21374,7 +21374,7 @@
 			(uuid "1bc02661-51fd-436d-93a0-e935983790f5")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R14")
 					(unit 1)
@@ -21460,7 +21460,7 @@
 			(uuid "b579e781-0a9e-4360-8d94-86fa3460c628")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "J12")
 					(unit 1)
@@ -21542,7 +21542,7 @@
 			(uuid "6752f7d3-384d-45a7-91ee-12ec4afc25a7")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R9")
 					(unit 1)
@@ -21621,7 +21621,7 @@
 			(uuid "c78d02bf-8726-48fd-ab2c-f8a59b02c4d0")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR040")
 					(unit 1)
@@ -21700,7 +21700,7 @@
 			(uuid "21233ed8-f18c-42bc-bd99-2481ae2d6329")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR061")
 					(unit 1)
@@ -21776,7 +21776,7 @@
 			)
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "H3")
 					(unit 1)
@@ -21858,7 +21858,7 @@
 			(uuid "7e950aa9-3753-4935-b4de-b5a0c5f98f5b")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R8")
 					(unit 1)
@@ -21934,7 +21934,7 @@
 			)
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "H2")
 					(unit 1)
@@ -22016,7 +22016,7 @@
 			(uuid "df96f359-ce0f-4a2a-8a4e-c0f78d5ade82")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "R2")
 					(unit 1)
@@ -22098,7 +22098,7 @@
 			(uuid "0fc1350d-27aa-46a7-be06-ced2faafb1ce")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C12")
 					(unit 1)
@@ -22180,7 +22180,7 @@
 			(uuid "d6392bad-e765-47a6-bd8e-723cd2accde8")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C5")
 					(unit 1)
@@ -22260,7 +22260,7 @@
 			(uuid "ed6a4a1f-f67c-4fb3-8ce2-c63ab502d777")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "C9")
 					(unit 1)
@@ -22339,7 +22339,7 @@
 			(uuid "0324c1af-d097-4cc6-b2da-7599eedc8c82")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR052")
 					(unit 1)
@@ -22419,7 +22419,7 @@
 			(uuid "255722c3-2d8b-4dc8-bbda-8aa9d7763be3")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR016")
 					(unit 1)
@@ -22498,7 +22498,7 @@
 			(uuid "c3b59955-2a0a-498d-802a-080522cb6737")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR053")
 					(unit 1)
@@ -22576,7 +22576,7 @@
 			(uuid "1a442dd3-c89b-46e0-a38c-82c8ea744726")
 		)
 		(instances
-			(project "Custom-ESP32-S3-Board-V2"
+			(project "Custom-ESP-USB-Only"
 				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
 					(reference "#PWR044")
 					(unit 1)
