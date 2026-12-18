@@ -8276,7 +8276,6 @@
 		)
 		(uuid "7244a140-d3be-45e9-91c7-e859090debb5")
 	)
-
 	(wire
 		(pts
 			(xy 293.37 110.49) (xy 293.37 113.03)
@@ -17378,6 +17377,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 435.61 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9f6a3560-ad3d-4fb8-8aea-8b102cd2cb08")
+		(property "Reference" "#PWR013"
+			(at 435.61 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 439.42 135.636 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 435.61 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 435.61 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 435.61 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ee357aa0-23b6-41f7-8bd8-f5efd4a9bfb0")
+		)
+		(instances
+			(project "Custom-ESP-USB-Only"
+				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 173.99 267.97 0)
 		(unit 1)
@@ -21922,81 +21998,4 @@
 		)
 	)
 	(embedded_fonts no)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 435.61 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9f6a3560-ad3d-4fb8-8aea-8b102cd2cb08")
-		(property "Reference" "#PWR013"
-			(at 435.61 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 439.42 135.636 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 435.61 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 435.61 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 435.61 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ee357aa0-23b6-41f7-8bd8-f5efd4a9bfb0")
-		)
-		(instances
-			(project "Custom-ESP-USB-Only"
-				(path "/5a9746e6-cf80-4c07-bd51-84992fc8b001"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
 )
